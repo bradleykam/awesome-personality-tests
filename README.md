@@ -25,6 +25,7 @@ Maintained for people who want a clear map of the personality-testing landscape,
 
 - [personality.fyi](https://personality.fyi) - Free 32-item OEJTS-based MBTI test with AI career advisor, type compatibility, and per-axis confidence scoring.
 - [16Personalities](https://www.16personalities.com) - Most popular free MBTI-style test; uses a proprietary NERIS item bank with Assertive/Turbulent extension.
+- [MBTI USA](https://mbtiusa.com/test?utm_source=github&utm_medium=external_awesome_list&utm_campaign=backlink_foundation_20260617&utm_content=awesome_personality_tests) - Free MBTI-style test with type results plus follow-up relationship, career, and communication guides.
 - [Truity TypeFinder](https://www.truity.com/test/type-finder-personality-test-new) - 100-item MBTI test with percentage scores on each dimension; full report paid.
 - [Crystal](https://www.crystalknows.com) - MBTI-focused B2B platform with profile inference from social media data.
 - [MBTIonline](https://www.mbtionline.com) - Official Myers-Briggs assessment from The Myers-Briggs Company; $49.95+.
