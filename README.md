@@ -78,6 +78,7 @@ Maintained for people who want a clear map of the personality-testing landscape,
 - [Boo](https://boo.world) - Social and dating app organized around personality types.
 - [Truity Compatibility](https://www.truity.com/blog) - Free articles + tools for type-based compatibility.
 - [16Personalities Relationships](https://www.16personalities.com/articles/relationships) - Type-pair relationship analyses.
+- [Typeza](https://typeza.ai/compatibility-test) - Free socionics test for two people that shows which of 16 relationship types they make.
 
 ## Research & academic resources
 
